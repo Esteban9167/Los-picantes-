@@ -3,3 +3,7 @@ python-dotenv
 numpy
 matplotlib
 pydicom
+torch
+torchvision
+scikit-learn
+grad-cam

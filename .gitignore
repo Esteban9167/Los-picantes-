@@ -3,3 +3,12 @@
 __pycache__/
 .ipynb_checkpoints/
 *.pyc
+.DS_Store
+*.pt
+*.pth
+
+# Índices y pesos locales (el código sí se versiona)
+cache/*
+!cache/README.md
+models/*
+!models/README.md
